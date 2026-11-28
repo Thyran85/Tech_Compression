@@ -1,0 +1,1 @@
+"""Adaptive media compression application."""
